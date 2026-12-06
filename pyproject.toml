@@ -7,9 +7,9 @@ authors = [
     { name = "Helmut Konrad Schewe", email = "helmutus@outlook.com" },
 ]
 dependencies = [
-    "bcrypt>=5.0.0,<6.0.0",
-    "configos>=1.1.0,<3.0.0",
-    "cryptography>=50.0.2,<51.0.0",
+    "bcrypt>=5.1.0,<6.0.0",
+    "configos>=1.2.2,<3.0.0",
+    "cryptography>=51.0.0,<52.0.0",
     "utilo>=2.112.3,<3.0.0",
 ]
 keywords = []
